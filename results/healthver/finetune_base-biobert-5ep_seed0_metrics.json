@@ -1,0 +1,83 @@
+{
+  "n": 1823,
+  "accuracy": 0.7471201316511246,
+  "macro_f1": 0.7345885724875449,
+  "mean_confidence": 0.9428484439849854,
+  "ece": 0.1963969621923816,
+  "report": "                       precision    recall  f1-score   support\n\n            supported     0.7267    0.7452    0.7358       671\n         contradicted     0.6757    0.6471    0.6611       425\ninsufficient_evidence     0.8063    0.8074    0.8069       727\n\n             accuracy                         0.7471      1823\n            macro avg     0.7362    0.7332    0.7346      1823\n         weighted avg     0.7466    0.7471    0.7467      1823\n",
+  "confusion_matrix": [
+    [
+      500,
+      79,
+      92
+    ],
+    [
+      101,
+      275,
+      49
+    ],
+    [
+      87,
+      53,
+      587
+    ]
+  ],
+  "accuracy_95ci": [
+    0.727921009325288,
+    0.7674163466812945
+  ],
+  "macro_f1_95ci": [
+    0.7152193555393203,
+    0.7560650267130519
+  ],
+  "init": "benchmarks/checkpoints/biobert-v1.1-base",
+  "seed": 0,
+  "best_epoch": 5,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.858050873099255,
+      "val_accuracy": 0.6246498599439776,
+      "val_macro_f1": 0.6104696715347505,
+      "minutes": 2.3561010519663492
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4547149582319901,
+      "val_accuracy": 0.6900093370681606,
+      "val_macro_f1": 0.6643430335792261,
+      "minutes": 2.4269862214724225
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.25117925974626504,
+      "val_accuracy": 0.711484593837535,
+      "val_macro_f1": 0.697291890826981,
+      "minutes": 2.5124525984128314
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.16159747376443206,
+      "val_accuracy": 0.7086834733893558,
+      "val_macro_f1": 0.6918032172288747,
+      "minutes": 2.4220616539319355
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.10336157275019449,
+      "val_accuracy": 0.7226890756302521,
+      "val_macro_f1": 0.7041262415327556,
+      "minutes": 2.428407144546509
+    }
+  ],
+  "hyperparameters": {
+    "epochs": 5,
+    "lr": 2e-05,
+    "batch_size": 16,
+    "max_length": 512,
+    "val_frac": 0.1,
+    "warmup": 0.1,
+    "weight_decay": 0.01,
+    "fp16": true
+  }
+}

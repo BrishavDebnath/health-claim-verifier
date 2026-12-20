@@ -1,0 +1,34 @@
+{
+  "n": 1823,
+  "accuracy": 0.5024684585847504,
+  "macro_f1": 0.441317008454758,
+  "mean_confidence": 0.9249233603477478,
+  "ece": 0.4226933300200884,
+  "report": "                       precision    recall  f1-score   support\n\n            supported     0.7931    0.1714    0.2819       671\n         contradicted     0.6245    0.3365    0.4373       425\ninsufficient_evidence     0.4541    0.9051    0.6048       727\n\n             accuracy                         0.5025      1823\n            macro avg     0.6239    0.4710    0.4413      1823\n         weighted avg     0.6186    0.5025    0.4469      1823\n",
+  "confusion_matrix": [
+    [
+      115,
+      34,
+      522
+    ],
+    [
+      13,
+      143,
+      269
+    ],
+    [
+      17,
+      52,
+      658
+    ]
+  ],
+  "accuracy_95ci": [
+    0.4794295117937466,
+    0.5277015907844212
+  ],
+  "macro_f1_95ci": [
+    0.4162562980575921,
+    0.46663305789627774
+  ],
+  "model": "benchmarks/checkpoints/deberta-v3-base-mnli-fever-anli"
+}

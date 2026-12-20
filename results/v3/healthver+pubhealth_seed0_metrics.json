@@ -1,0 +1,179 @@
+{
+  "tag": "healthver+pubhealth_seed0",
+  "train_sources": [
+    "healthver",
+    "pubhealth"
+  ],
+  "seed": 0,
+  "best_epoch": 4,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7887811868363975,
+      "val_macro_f1": 0.6414366139709461,
+      "minutes": 3.6151071468989056
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5738108441870436,
+      "val_macro_f1": 0.7006664072380581,
+      "minutes": 3.2442088802655538
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.41917939574545265,
+      "val_macro_f1": 0.7286133072373447,
+      "minutes": 3.0068819602330525
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.27803518372213737,
+      "val_macro_f1": 0.7345782388925933,
+      "minutes": 2.999044346809387
+    }
+  ],
+  "n_train": 9359,
+  "hyperparameters": {
+    "epochs": 4,
+    "lr": 2e-05,
+    "batch_size": 16,
+    "class_weights": [
+      0.5764350891113281,
+      0.9658410549163818,
+      4.350999355316162
+    ],
+    "init": "benchmarks/checkpoints/biobert-v1.1-base"
+  },
+  "all": {
+    "n": 1019,
+    "accuracy": 0.7693817468105987,
+    "macro_f1": 0.7239143995679944,
+    "mean_confidence": 0.8906438946723938,
+    "ece": 0.1220441805134812,
+    "report": "                       precision    recall  f1-score   support\n\n            supported     0.8778    0.7669    0.8186       562\n         contradicted     0.6810    0.8048    0.7377       374\ninsufficient_evidence     0.6047    0.6265    0.6154        83\n\n             accuracy                         0.7694      1019\n            macro avg     0.7211    0.7327    0.7239      1019\n         weighted avg     0.7833    0.7694    0.7724      1019\n",
+    "confusion_matrix": [
+      [
+        431,
+        116,
+        15
+      ],
+      [
+        54,
+        301,
+        19
+      ],
+      [
+        6,
+        25,
+        52
+      ]
+    ],
+    "accuracy_95ci": [
+      0.7438420019627086,
+      0.7939156035328754
+    ],
+    "macro_f1_95ci": [
+      0.6838655536600948,
+      0.7575490452721715
+    ]
+  },
+  "cancer": {
+    "n": 69,
+    "accuracy": 0.8115942028985508,
+    "macro_f1": 0.677809433364989,
+    "mean_confidence": 0.8977672457695007,
+    "ece": 0.0885339768036552,
+    "report": "                       precision    recall  f1-score   support\n\n            supported     0.8333    0.8974    0.8642        39\n         contradicted     0.8000    0.7407    0.7692        27\ninsufficient_evidence     0.5000    0.3333    0.4000         3\n\n             accuracy                         0.8116        69\n            macro avg     0.7111    0.6572    0.6778        69\n         weighted avg     0.8058    0.8116    0.8069        69\n",
+    "confusion_matrix": [
+      [
+        35,
+        4,
+        0
+      ],
+      [
+        6,
+        20,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "accuracy_95ci": [
+      0.7246376811594203,
+      0.8985507246376812
+    ],
+    "macro_f1_95ci": [
+      0.497218567251462,
+      0.882098196708402
+    ]
+  },
+  "pubhealth": {
+    "n": 934,
+    "accuracy": 0.784796573875803,
+    "macro_f1": 0.6670137648471358,
+    "mean_confidence": 0.8981204032897949,
+    "ece": 0.11332381320459176,
+    "report": "                       precision    recall  f1-score   support\n\n            supported     0.8882    0.7884    0.8353       534\n         contradicted     0.6939    0.8273    0.7548       359\ninsufficient_evidence     0.4688    0.3659    0.4110        41\n\n             accuracy                         0.7848       934\n            macro avg     0.6836    0.6605    0.6670       934\n         weighted avg     0.7951    0.7848    0.7857       934\n",
+    "confusion_matrix": [
+      [
+        421,
+        109,
+        4
+      ],
+      [
+        49,
+        297,
+        13
+      ],
+      [
+        4,
+        22,
+        15
+      ]
+    ],
+    "accuracy_95ci": [
+      0.7580032119914346,
+      0.8104925053533191
+    ],
+    "macro_f1_95ci": [
+      0.6103131164389425,
+      0.7146915409634718
+    ]
+  },
+  "healthver": {
+    "n": 85,
+    "accuracy": 0.6,
+    "macro_f1": 0.49704661558109836,
+    "mean_confidence": 0.8084901571273804,
+    "ece": 0.2278014183044434,
+    "report": "                       precision    recall  f1-score   support\n\n            supported     0.5882    0.3571    0.4444        28\n         contradicted     0.2857    0.2667    0.2759        15\ninsufficient_evidence     0.6852    0.8810    0.7708        42\n\n             accuracy                         0.6000        85\n            macro avg     0.5197    0.5016    0.4970        85\n         weighted avg     0.5828    0.6000    0.5760        85\n",
+    "confusion_matrix": [
+      [
+        10,
+        7,
+        11
+      ],
+      [
+        5,
+        4,
+        6
+      ],
+      [
+        2,
+        3,
+        37
+      ]
+    ],
+    "accuracy_95ci": [
+      0.49411764705882355,
+      0.7058823529411765
+    ],
+    "macro_f1_95ci": [
+      0.38686396275681995,
+      0.6096706071706072
+    ]
+  }
+}

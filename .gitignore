@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Model weights (~430 MB): python tools/fetch_models.py downloads them from the
+# release, or rebuild with benchmarks/train_v3.py --seed 0 --save and copy
+# benchmarks/checkpoints/v3_healthver+pubhealth_seed0 to biobert_v3_model/
+biobert_v3_model/
+
+# Generated vector store — rebuild with `python build_database.py`
+chroma_db/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Third-party benchmark data, fetched separately (see benchmarks/README.md)
+data/external/
+
+# Fine-tuned benchmark checkpoints
+benchmarks/checkpoints/
+
+# Real-data dataset v3: rebuilt from data/external by tools/dataset/build_real_dataset.py
+# (contains quoted fact-check article text; not redistributed)
+data/v3/
+data/v3_strict/
+
+# Prediction files that quote PUBHEALTH / HealthVer claim and evidence text
+# (not redistributed, like data/v3/); the metrics files are kept.
+results/v3/*_predictions.csv
+results/v3_strict/*_predictions.csv
+results/end_to_end_*_predictions.csv
+results/healthver/*_predictions.csv
+
+# Release archives and partial downloads
+*.zip
+*.zip.part
+.pytest_cache/

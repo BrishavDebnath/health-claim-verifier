@@ -1,0 +1,42 @@
+{
+  "model": "biobert_v3_model",
+  "fitted_on": "train_v3.py seed-0 validation split (1040 rows, not trained on)",
+  "temperature": 1.7326,
+  "measured_on": "data/v3/test.csv (1019 rows, not used for training or fitting)",
+  "test_raw": {
+    "accuracy": 0.7693817468105987,
+    "macro_f1": 0.7239143995679944,
+    "mean_confidence": 0.8906447887420654,
+    "ece": 0.12204894946999595,
+    "nll": 0.6093857288360596,
+    "brier": 0.34028818469074784,
+    "wrong_answers_mean_confidence": 0.7805269360542297
+  },
+  "test_calibrated": {
+    "accuracy": 0.7693817468105987,
+    "macro_f1": 0.7239143995679944,
+    "mean_confidence": 0.8062689304351807,
+    "ece": 0.0578734242997998,
+    "nll": 0.5128166079521179,
+    "brier": 0.30665843454901914,
+    "wrong_answers_mean_confidence": 0.6750306487083435
+  },
+  "cancer_test_raw": {
+    "accuracy": 0.8115942028985508,
+    "macro_f1": 0.677809433364989,
+    "mean_confidence": 0.8977698087692261,
+    "ece": 0.08852783666140791,
+    "nll": 0.5047716498374939,
+    "brier": 0.26016958295866915,
+    "wrong_answers_mean_confidence": 0.7586185932159424
+  },
+  "cancer_test_calibrated": {
+    "accuracy": 0.8115942028985508,
+    "macro_f1": 0.677809433364989,
+    "mean_confidence": 0.8149381279945374,
+    "ece": 0.08251326153243797,
+    "nll": 0.44385862350463867,
+    "brier": 0.2506224793167188,
+    "wrong_answers_mean_confidence": 0.6693687438964844
+  }
+}

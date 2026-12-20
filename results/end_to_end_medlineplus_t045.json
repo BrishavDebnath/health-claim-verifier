@@ -1,0 +1,57 @@
+{
+  "tag": "medlineplus_t045",
+  "model": "biobert_v3_model",
+  "collection": "health_facts",
+  "threshold": 0.45,
+  "top_k": 3,
+  "coverage": 0.45829244357212956,
+  "coverage_cancer": 0.7681159420289855,
+  "coverage_at_threshold": {
+    "0.30": 0.8292443572129539,
+    "0.35": 0.7222767419038273,
+    "0.40": 0.6064769381746811,
+    "0.45": 0.45829244357212956,
+    "0.50": 0.3150147203140334,
+    "0.55": 0.18940137389597644,
+    "0.60": 0.10304219823356231,
+    "0.65": 0.047105004906771344,
+    "0.70": 0.016683022571148183
+  },
+  "median_top_similarity": 0.4353138208389282,
+  "top_source_counts": {
+    "MedlinePlus, National Library of Medicine": 995,
+    "WHO": 14,
+    "author-curated": 9,
+    "NCI": 1
+  },
+  "all": {
+    "n": 1019,
+    "accuracy": 0.3179587831207066,
+    "macro_f1": 0.31228131399865916,
+    "predicted": {
+      "insufficient_evidence": 620,
+      "supported": 252,
+      "contradicted": 147
+    }
+  },
+  "cancer": {
+    "n": 69,
+    "accuracy": 0.4492753623188406,
+    "macro_f1": 0.39368197278911565,
+    "predicted": {
+      "supported": 25,
+      "contradicted": 22,
+      "insufficient_evidence": 22
+    }
+  },
+  "evidence_found": {
+    "n": 467,
+    "accuracy": 0.6274089935760171,
+    "macro_f1": 0.552958152958153,
+    "predicted": {
+      "supported": 252,
+      "contradicted": 147,
+      "insufficient_evidence": 68
+    }
+  }
+}

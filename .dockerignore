@@ -1,0 +1,12 @@
+.git
+.venv
+venv
+__pycache__
+.pytest_cache
+chroma_db
+biobert_v3_model
+benchmarks/checkpoints
+data/external
+data/v3
+data/v3_strict
+results

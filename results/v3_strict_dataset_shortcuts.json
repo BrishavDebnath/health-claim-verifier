@@ -1,0 +1,115 @@
+{
+  "n_train": 9735,
+  "n_test": 962,
+  "majority_class": {
+    "accuracy": 0.5644490644490644
+  },
+  "claim_only": {
+    "accuracy": 0.7016632016632016,
+    "macro_f1": 0.5467150577836138
+  },
+  "evidence_only": {
+    "accuracy": 0.7463617463617463,
+    "macro_f1": 0.6100629943470763
+  },
+  "claim_plus_evidence": {
+    "accuracy": 0.7557172557172557,
+    "macro_f1": 0.6044735425345839
+  },
+  "hard_subset_size": 235,
+  "biobert": {
+    "accuracy_all": 0.7827442827442828,
+    "accuracy_hard_subset": 0.46382978723404256,
+    "accuracy_easy_subset": 0.8858321870701513
+  },
+  "cue_words_train": {
+    "claim:cure": {
+      "n": 70,
+      "contradicted": 0.54,
+      "supported": 0.39,
+      "insufficient_evidence": 0.07
+    },
+    "ev:cure": {
+      "n": 129,
+      "supported": 0.53,
+      "contradicted": 0.4,
+      "insufficient_evidence": 0.07
+    },
+    "claim:prevent": {
+      "n": 169,
+      "contradicted": 0.44,
+      "supported": 0.38,
+      "insufficient_evidence": 0.18
+    },
+    "ev:prevent": {
+      "n": 477,
+      "supported": 0.62,
+      "contradicted": 0.3,
+      "insufficient_evidence": 0.08
+    },
+    "ev:exactly": {
+      "n": 41,
+      "supported": 0.56,
+      "contradicted": 0.34,
+      "insufficient_evidence": 0.1
+    },
+    "ev:100%": {
+      "n": 18,
+      "contradicted": 0.61,
+      "supported": 0.33,
+      "insufficient_evidence": 0.06
+    },
+    "ev:guarantee": {
+      "n": 26,
+      "supported": 0.73,
+      "contradicted": 0.23,
+      "insufficient_evidence": 0.04
+    },
+    "ev:does not mean": {
+      "n": 10,
+      "contradicted": 0.6,
+      "supported": 0.4
+    },
+    "ev:insufficient": {
+      "n": 13,
+      "supported": 0.62,
+      "contradicted": 0.23,
+      "insufficient_evidence": 0.15
+    },
+    "claim:no evidence": {
+      "n": 10,
+      "insufficient_evidence": 0.6,
+      "contradicted": 0.4
+    },
+    "ev:no evidence": {
+      "n": 108,
+      "contradicted": 0.72,
+      "supported": 0.19,
+      "insufficient_evidence": 0.09
+    },
+    "claim:increases": {
+      "n": 13,
+      "supported": 0.62,
+      "contradicted": 0.31,
+      "insufficient_evidence": 0.08
+    },
+    "ev:increases": {
+      "n": 52,
+      "supported": 0.58,
+      "contradicted": 0.37,
+      "insufficient_evidence": 0.06
+    },
+    "claim:risk": {
+      "n": 254,
+      "supported": 0.56,
+      "contradicted": 0.3,
+      "insufficient_evidence": 0.13
+    },
+    "ev:risk": {
+      "n": 671,
+      "supported": 0.61,
+      "contradicted": 0.32,
+      "insufficient_evidence": 0.06
+    }
+  }
+}
