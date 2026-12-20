@@ -4,6 +4,7 @@ Streamlit interface for the health claim verifier.
 Run with:  streamlit run app.py
 """
 
+import re
 import time
 
 import streamlit as st
@@ -102,16 +103,21 @@ with st.sidebar:
 
 # ------------------------------------------------------------------ input
 st.markdown("---")
-left, right = st.columns([3, 1])
-with left:
-    user_claim = st.text_input(
-        "Enter a health claim:",
-        placeholder="e.g., Antibiotics cure the flu",
-        key="claim_input",
-    )
-with right:
-    st.markdown("<br>", unsafe_allow_html=True)
-    verify = st.button("Verify claim", type="primary", use_container_width=True)
+# One form: pressing Enter and clicking the button both submit, and the text
+# stays in the box afterwards (clear_on_submit=False).
+with st.form("claim_form", clear_on_submit=False, border=False):
+    left, right = st.columns([3, 1], vertical_alignment="bottom")
+    with left:
+        user_claim = st.text_input(
+            "Enter a health claim:",
+            placeholder="e.g., Antibiotics cure the flu",
+            help="Write the claim as a statement (\"Turmeric cures cancer\"), "
+                 "not a question: the model was trained on statements.",
+        )
+    with right:
+        verify = st.form_submit_button("Verify claim", type="primary",
+                                       use_container_width=True)
+
 
 BADGE = {
     "supported": ("Supported", st.success),
@@ -126,6 +132,11 @@ QUALITY_TEXT = {
 }
 
 if verify and user_claim.strip():
+    user_claim = user_claim.strip()
+    with st.container(border=True):
+        st.caption("Results below are for this claim")
+        shown = re.sub(r"([\\`*_{}\[\]()#+\-.!|>~<])", r"\\\1", user_claim)
+        st.markdown(f"**“{shown}”**")
     started = time.time()
     try:
         with st.spinner("Retrieving evidence..."):
